@@ -68,7 +68,7 @@ export default function Loader({ leaving }) {
         {/* Branded Identity */}
         <div className="loader-mark">
           <span className="loader-bracket">&lt;</span>
-          <span className="loader-name">Avishka Ranaweera</span>
+          <span className="loader-name">Avishka Ranaveera</span>
           <span className="loader-bracket">/&gt;</span>
         </div>
 

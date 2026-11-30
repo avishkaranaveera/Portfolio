@@ -1,16 +1,16 @@
 import { useEffect } from "react";
 
 const SITE_URL = "https://avishka-ranaweera.web.app";
-const DEFAULT_NAME = "Avishka Ranaweera";
-const DEFAULT_TITLE = "Avishka Ranaweera — Full-Stack Developer, AI Enthusiast & DevOps Learner";
+const DEFAULT_NAME = "Avishka Ranaveera";
+const DEFAULT_TITLE = "Avishka Ranaveera — Full-Stack Developer, AI Enthusiast & DevOps Learner";
 const DEFAULT_DESC =
-  "Portfolio of Avishka Ranaweera — Full-Stack Developer, AI Enthusiast, and DevOps Learner specializing in React, Node, Python, Docker, AI integrations, and cloud architectures.";
+  "Portfolio of Avishka Ranaveera — Full-Stack Developer, AI Enthusiast, and DevOps Learner specializing in React, Node, Python, Docker, AI integrations, and cloud architectures.";
 
 export default function SEO({
   title,
   description = DEFAULT_DESC,
   path = "/",
-  keywords = "Avishka Ranaweera, full-stack developer, software engineer, AI enthusiast, DevOps learner, React, Node, Python, Docker, portfolio",
+  keywords = "Avishka Ranaveera, full-stack developer, software engineer, AI enthusiast, DevOps learner, React, Node, Python, Docker, portfolio",
 }) {
   const fullTitle = title
     ? `${title} | ${DEFAULT_NAME}`

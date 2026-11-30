@@ -7,7 +7,7 @@ export default function AboutPage({ profile, stats, testimonials }) {
     <div className="page page-about">
       <SEO
         title="About Me"
-        description={`Learn more about ${profile?.name || "Avishka Ranaweera"}, full-stack development experience, and engineering background.`}
+        description={`Learn more about ${profile?.name || "Avishka Ranaveera"}, full-stack development experience, and engineering background.`}
         path="/about"
       />
 

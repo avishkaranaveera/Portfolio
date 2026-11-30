@@ -3,7 +3,7 @@
 // and ProfileController.java, which serve the same content for local development.
 
 export const profile = {
-  name: "Avishka Ranaweera",
+  name: "Avishka Ranaveera",
   title: "Full-Stack Developer | Freelancer | AI Enthusiast | DevOps Learner",
   tagline:
     "Freelance Full-Stack Developer engineering intelligent web applications, modern AI integrations, and automated DevOps delivery pipelines.",
@@ -21,8 +21,8 @@ export const profile = {
     "Fast turnaround on bug fixes and iteration during active projects",
   ],
   socials: [
-    { platform: "GitHub", url: "https://github.com/your-username" },
-    { platform: "LinkedIn", url: "https://linkedin.com/in/your-username" },
+    { platform: "GitHub", url: "https://github.com/avishkaranaveera" },
+    { platform: "LinkedIn", url: "https://linkedin.com/in/avishkaranaveera" },
   ],
 };
 

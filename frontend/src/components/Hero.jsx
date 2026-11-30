@@ -62,7 +62,7 @@ export default function Hero({ profile, stats }) {
     return () => clearTimeout(timeout);
   }, [displayedText, isDeleting, roleIndex]);
 
-  const displayName = profile?.name || "Avishka Ranaweera";
+  const displayName = profile?.name || "Avishka Ranaveera";
   const rolePrefix = ROLES[roleIndex].startsWith("A") ? "I am an " : "I am a ";
 
   return (

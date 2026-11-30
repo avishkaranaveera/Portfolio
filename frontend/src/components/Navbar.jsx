@@ -62,7 +62,7 @@ export default function Navbar({ name }) {
       <div className="navbar-inner">
         <Link to="/" className="navbar-brand">
           <span className="brand-dot" />
-          <span className="brand-name">{name || "Avishka Ranaweera"}</span>
+          <span className="brand-name">{name || "Avishka Ranaveera"}</span>
         </Link>
 
         {/* Clean, Basic Desktop Navigation with Smooth Pill */}

@@ -6,7 +6,7 @@ export default function ContactPage({ profile }) {
     <div className="page page-contact">
       <SEO
         title="Contact Me"
-        description={`Get in touch with ${profile?.name || "Avishka Ranaweera"} for projects, consulting, or full-time opportunities.`}
+        description={`Get in touch with ${profile?.name || "Avishka Ranaveera"} for projects, consulting, or full-time opportunities.`}
         path="/contact"
       />
 

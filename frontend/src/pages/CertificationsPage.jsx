@@ -6,7 +6,7 @@ export default function CertificationsPage({ certifications = [] }) {
     <div className="page page-certifications">
       <SEO
         title="Qualifications & Certifications"
-        description="Verified qualifications, professional certifications, and added value achievements earned by Avishka Ranaweera."
+        description="Verified qualifications, professional certifications, and added value achievements earned by Avishka Ranaveera."
         path="/certifications"
       />
 

@@ -28,7 +28,7 @@ export default function Footer({ profile }) {
         </div>
 
         <p className="footer-copy">
-          &copy; {year} {profile?.name || "Avishka Ranaweera"}. All rights reserved.
+          &copy; {year} {profile?.name || "Avishka Ranaveera"}. All rights reserved.
         </p>
       </div>
     </footer>

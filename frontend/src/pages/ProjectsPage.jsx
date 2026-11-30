@@ -23,7 +23,7 @@ export default function ProjectsPage({ projects = [] }) {
     <div className="page page-projects">
       <SEO
         title="Projects"
-        description="Explore full-stack software development projects, open-source repositories, and web applications built by Avishka Ranaweera."
+        description="Explore full-stack software development projects, open-source repositories, and web applications built by Avishka Ranaveera."
         path="/projects"
       />
 
