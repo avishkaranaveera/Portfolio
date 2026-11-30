@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const SITE_URL = "https://avishka-ranaweera.web.app";
+const SITE_URL = "https://avishka-ranaveera.web.app";
 const DEFAULT_NAME = "Avishka Ranaveera";
 const DEFAULT_TITLE = "Avishka Ranaveera — Full-Stack Developer, AI Enthusiast & DevOps Learner";
 const DEFAULT_DESC =
